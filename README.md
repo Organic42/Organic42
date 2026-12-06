@@ -1,19 +1,16 @@
 <!-- Header -->
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Sarthak Wage — Co-founder @ ArthaFlow Global · Applied ML · Medical imaging · Agents" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Sarthak Wage — Robotics &amp; AI Engineer · Applied ML · Medical imaging · Agents" width="100%"></picture>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Co-founder+%40+ArthaFlow+Global;Applied+ML+%C2%B7+Medical+imaging+%C2%B7+Agents;Previously+Founder+%26+CTO+%40+MeshCraft;If+it+doesn't+ship%2C+it+doesn't+exist." alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Robotics+%26+AI+Engineer;Applied+ML+%C2%B7+Medical+imaging+%C2%B7+Agents;Previously+Founder+%26+CTO+%40+MeshCraft;If+it+doesn't+ship%2C+it+doesn't+exist." alt="typing" />
 </a>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/sarthak-wage-993b5a282/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://arthaflowglobal.com">
-  <img src="https://img.shields.io/badge/ArthaFlow-D4A843?style=for-the-badge&logo=googleearth&logoColor=white" />
 </a>
 <a href="https://www.meshcraftassets.com">
   <img src="https://img.shields.io/badge/MeshCraft-8E75B2?style=for-the-badge&logo=blender&logoColor=white" />
@@ -28,7 +25,7 @@
 
 ```yaml
 name:       Sarthak Wage
-role:       Co-founder @ ArthaFlow Global
+role:       Robotics & AI Engineer · B.Tech @ KJ Somaiya (2027)
 previously: Founder & CTO @ MeshCraft (Rs 22L revenue, Rs 50L seed, 8-person team)
 focus:      Applied ML · Medical imaging · LLM agents · Full-stack
 location:   Mumbai, India 🇮🇳
@@ -38,7 +35,7 @@ fueled_by:  Endurance cycling, hard problems, and good design
 ```
 
 > I'm a builder who doesn't believe in picking a lane. One week it's a medical segmentation
-> pipeline, the next it's a tool-calling agent over trade data. **Curiosity is my stack.**
+> pipeline, the next it's an AI assistant over chemical-plant data. **Curiosity is my stack.**
 
 <br/>
 
@@ -46,10 +43,9 @@ fueled_by:  Endurance cycling, hard problems, and good design
 
 <p align="center">
 <a href="https://github.com/Organic42/MEDSYS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-medsys-dark.svg"><img src="assets/card-medsys-light.svg" alt="MEDSYS — DICOM to 3D medical imaging platform. Dice 0.95 · IoU 0.91 on lung segmentation." width="49%"></picture></a>
-<a href="https://arthaflowglobal.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-arthaflow-dark.svg"><img src="assets/card-arthaflow-light.svg" alt="ArthaFlow Global — the operating system for global trade. 134+ pinned assertions, validated by mutation testing." width="49%"></picture></a>
+<a href="https://github.com/Organic42/team-men-in-market-et-hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cruxiq-dark.svg"><img src="assets/card-cruxiq-light.svg" alt="CruxIQ — geopolitical risk intelligence for Indian industrial energy buyers. 77.8% hit rate on a five-year backtest." width="49%"></picture></a>
 </p>
 <p align="center">
-<a href="https://github.com/Organic42/team-men-in-market-et-hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cruxiq-dark.svg"><img src="assets/card-cruxiq-light.svg" alt="CruxIQ — geopolitical risk intelligence for Indian industrial energy buyers. 77.8% hit rate on a five-year backtest." width="49%"></picture></a>
 <a href="https://github.com/Organic42/PashuAI_V1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kisan-dark.svg"><img src="assets/card-kisan-light.svg" alt="Kisan Sahayak — multilingual AI advisory assistant for Indian farmers. Piloted with 1,200 farmers." width="49%"></picture></a>
 </p>
 
